@@ -8,6 +8,8 @@ dsh-superagent runs on the DeepSeek Harness (`dsh`) command line.
 
 ### Quick start
 
+环境要求：推荐使用 Node.js 18 或更高版本。
+
 Install [Node.js](https://nodejs.org/), then start the Web UI:
 
 ```sh
