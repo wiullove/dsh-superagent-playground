@@ -11,7 +11,7 @@ dsh-superagent runs on the DeepSeek Harness (`dsh`) command line.
 Install [Node.js](https://nodejs.org/), then start the Web UI:
 
 ```sh
-npx @deepseek-ai/dsh web
+npx @deepseek-ai/dhs web
 ```
 
 The command starts the Web UI at `http://127.0.0.1:3080` by default and opens it in the default browser for a local launch. Pass `--no-open` to run the server without opening a browser.
