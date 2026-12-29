@@ -36,3 +36,7 @@ The command runs one fresh persisted session, prints the final answer, and exits
 | `npx @deepseek-ai/dsh --profile sdk` | Serve SDK clients over JSON-RPC stdio. |
 
 See the [DeepSeek Harness documentation](https://deepseek-harness.github.io/deepseek-harness/) for the full Web UI guide and CLI reference.
+
+## 反馈
+
+有问题请提 Issue。
